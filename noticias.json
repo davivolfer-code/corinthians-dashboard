@@ -1,20 +1,69 @@
 {
-  "updatedAt": "2027-01-01T02:10:30Z",
+  "updatedAt": "2027-01-01T09:46:09Z",
   "source": "Google Notícias · Corinthians",
   "feedUrl": "https://news.google.com/rss/search?q=Corinthians+futebol&hl=pt-BR&gl=BR&ceid=BR:pt-419",
   "items": [
+    {
+      "title": "Jogos do Corinthians Sub-20 em Janeiro de 2027",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSW5IaUhOOGZIZk9sVWt0YTZtVnFCNW5vX1kxZDNFa0dSckNGNFBrNVFGS2NNWkFQdFdzXzN0d1BZYjJ0X29rRW9PV2FjUHdITjR3cEhRTHlSVE1WcUIwcmtoWkxkNS1CSGFoUmhaUzRRQlgxeEIxTXYzcjV0aDJtSHJB?oc=5",
+      "summary": "Jogos do Corinthians Sub-20 em Janeiro de 2027 Meu Timão",
+      "publishedAt": "2027-01-01T09:05:16Z",
+      "source": "Meu Timão"
+    },
+    {
+      "title": "Corinthians inicia 2027 com futuro político incerto e missão de reorganizar as finanças",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS1FUbmJNYkE3eEo4M2E0ODF2WGtGNEhNZXRqOWZVY25ZYWZjT3dHUmVDNy1wQ2RXc01QbHdLVmVmVzRZZThMR3NnTjNQaklCOFRteVM3UXE3YS0zRlNlTGw0VkVvYXIyNVRiNHhhMVc4M0dwZ0NZUG1WMTAwRHYtWExJcV9ORnZLQ2luaGZKSXRWSmxfZVh6NHJGcnBuVVdUeTBQQtIBqgFBVV95cUxQSm5Wb1ZZNXU1LTV5cVlrLXJzMUxJamRualRVYmc0QklUWnkyX0o4UjBKazdYSVdFUlpZS1ZWbjhuekFGYWdNS1hETDA1RmRTLWtqZWRJTHYxaWxGakk3MHRTcWdiMEZtS0txUjNyeDFCckpkQWlnaTZ3WW9LaUpuQmhKLXRQaTQyNlUwYXpLbjJCaEFpQjRhUVZwbVVsZEFJRkVYeHN1X1FlQQ?oc=5",
+      "summary": "Corinthians inicia 2027 com futuro político incerto e missão de reorganizar as finanças Gazeta Esportiva",
+      "publishedAt": "2027-01-01T09:00:00Z",
+      "source": "Gazeta Esportiva"
+    },
+    {
+      "title": "Corinthians inicia ano com três baixas por lesão e prevê retornos até março",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUjAzNDBlTXhkenlQd0llZzg2bFAya2xsbUx3VGJOWkFYVTQ5ZU5rTlFWS0VGOTdrTFNuelhWYXZmT2t4Z1V3Um11UEY1WmVvWFA0UUxXa0JGMTNSNGZSbDBncG1kbkdJRzJ1MEVLbGdfb3JwdFd4d2Z0elljRm9Bd0FEOXBHbmRka29udUVXbVlpTjEwdl9TR1g0OHB0OGVxcVZoTEpxa0wyVTRrUmdFeDNwNUxGVVRzSndHZ3pkY1NXcFhxcnlEMy1FcnZxcDFMcjhNVw?oc=5",
+      "summary": "Corinthians inicia ano com três baixas por lesão e prevê retornos até março UOL",
+      "publishedAt": "2027-01-01T08:30:00Z",
+      "source": "UOL"
+    },
+    {
+      "title": "Idealizador da SAFiel revela planos para 2027 e se coloca à disposição do Corinthians",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN1RfWm9aR09hVkwzbDYwSFcxS0N3bmpiRXYxSmRXSTN2MmRHLXFTVUo0Mi1Kck1jSi1wNDR4bTlTa2UtRzFsTVNzb1NQNXlsVG1KUHhUNmM2LXBzd2NsS2JiUGloaFg5Sndqc0RYaHRvUjRWQWJfNEEzU3pfeFd0SlZ5cERUTTFPY0VYLW9ZajJ1VkI1UzZGRWF4TE0xampZdjFaWmhONUItZHJIeld4bzV6LUEzekRlN3k2SFU3eGFCTGJVOFRMdGRvMGhiTGk5R1Jtb05La0hUS2pF?oc=5",
+      "summary": "Idealizador da SAFiel revela planos para 2027 e se coloca à disposição do Corinthians Meu Timão",
+      "publishedAt": "2027-01-01T08:00:14Z",
+      "source": "Meu Timão"
+    },
+    {
+      "title": "Corinthians lidera ranking histórico de títulos da Copa São Paulo de Futebol Jr.",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNalk0X0h0ZGd5ZDNaQU1NaGVJZWFFRnJGZ05LQ2N6U0pqb3RoRGE3UVliMXZ1T09rRlpIYkNISkRfVmpHU05CVlc1d1BJc1NaMVhoTS03N2NIRkd1M2JtRllrOWhTT3YzYl9RTkl2M1BJMngtOU1uaGdxSFp3QUt5MjduWUhaeVhHYXVxOWQ0cl9GdkUwUWdpSWtjU2pjMnBkcjlkSTFGcnZ0TlNBRFRWVWZHOG1Rb1Y0bW1fM1A5RDhZSzV6VmNGQ2Y4TV8wVjFuY2I4dnQzZy12RW04ckRJR19XMVhnTUxkVV9KcXZuTjFWVW5Db2dsWGg4WFJxUEwzTFotNGpxckIyZlY1OXZ3?oc=5",
+      "summary": "Corinthians lidera ranking histórico de títulos da Copa São Paulo de Futebol Jr. Terra",
+      "publishedAt": "2027-01-01T08:00:00Z",
+      "source": "Terra"
+    },
+    {
+      "title": "Marquinhos, Willian, Deco, Jô, Malcom, Guilherme Arana e Sylvinho: 7 jogadores revelados pelo Corinthians na Copinha",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPbFJLalZlcFhocHJwUDNZbUpubTUyanZYZ01DdnFBSF9vRlZUb3ExUEdJMURCUDFtM09JNHhCNE9TOVdzZXlsbTZ4UUFkQlVOWU9YVnpJeFRjX2dzNjNYTVhMS1ZaMnlILXFJNmJSUkUzcktjRjBHQ2x2Mzd2ZmFmMHF6aUNudGlwNHItbGhMU19lSHljS1NaUVRBSGdZYWZldk1RVjlhelY1b2x4SDFWYXN1akFlZFh4SmJkTGVnOFFPYlJFcGtadGtaRVgyUmJpYVBQaTQ2eUtPck1Gd091OFZGTzZTQTUtUUt6X0VIOEp1U0lXcWpaQ214NDlBRGFsVVowSG00cFBqbE05VFJmQlg2QVRyOVRmMU1qZ3FTbEdELW1vejdsX1Bn?oc=5",
+      "summary": "Marquinhos, Willian, Deco, Jô, Malcom, Guilherme Arana e Sylvinho: 7 jogadores revelados pelo Corinthians na Copinha Terra",
+      "publishedAt": "2027-01-01T08:00:00Z",
+      "source": "Terra"
+    },
+    {
+      "title": "Itaquera foi palco de eliminações e reação do Corinthians em 2026; relembre o ano do time",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON0pPSkhWM0h0eDV3b2dRbzhrWUFfRS05a1FZU1JSNS1ldzVWM2p4NnpoZU02dHNETXluRVB5bnk3TXRpanRHcDNMZTlabkVSOG1uUXluUGFwUXFPUC1NNXNuTkVMZ1pHOUprcmxSaGdQcDZTMWtfeUJDX19zUDQxMTR2Um5BdGFKRHhDckZiYnBYMmRsajNPd2tjaUlnRDhBcFlBUGpTbWV5SkdtOG42Z3BfMHRKZjJHLVlsNl96WTV5WjdzUktxR2NHazc?oc=5",
+      "summary": "Itaquera foi palco de eliminações e reação do Corinthians em 2026; relembre o ano do time R7 Esportes",
+      "publishedAt": "2027-01-01T05:00:01Z",
+      "source": "R7 Esportes"
+    },
+    {
+      "title": "Jogos do Corinthians em Janeiro de 2027",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nLVNVWkhTTFhCcUQ3Y0o1TWdPMFN3R25fOGh4Q1BELUdHQ1J5WVFrZ1lKbWtNaVlfVWtZcUJoUjg2RE5vRFNhRVhJMF9WSzM1RVZVWjFtMmxRMkM0QmltVnJkOC1kMVF4MTFfQjFFX1pjV05KdDFlSQ?oc=5",
+      "summary": "Jogos do Corinthians em Janeiro de 2027 Meu Timão",
+      "publishedAt": "2027-01-01T03:04:49Z",
+      "source": "Meu Timão"
+    },
     {
       "title": "Atacante do Corinthians fala sobre diferenças entre o Sub-17 e o Sub-20 e elogia treinadores",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT0s5czAxV2luUXZFcjNua1VwODZxUGw1OGlFZTRITWdRUThXMGlYb1pEV215TjR6dWRQQ3N2eVYwTVRqaDBHdlVSWGI2cDFFcGZ5MjlKYUlON05jM1NRVG5pMVZCTnMxOUtYMFpINUIzb3hiQjlEZTQyajB6YmJ1YTlLSUlwQWxubzhUalFaODdrYTN4SHlMdnlsTjNZaHRXRmVTc0pkUDFYM1l1amR0MEllbVlTY1MxUG9Pa0xod2wzT3I2UENfUTgtcmZUVWN1UXdnenhNbi1YVEE5TEZUd0dtZGcwQQ?oc=5",
       "summary": "Atacante do Corinthians fala sobre diferenças entre o Sub-17 e o Sub-20 e elogia treinadores Meu Timão",
       "publishedAt": "2027-01-01T01:00:00Z",
-      "source": "Meu Timão"
-    },
-    {
-      "title": "Joia do Corinthians revela impacto emocional após sequência de lesões e agradece apoio do clube",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdk9VZzZpeXNvWk9yMEZfQkpKd3haZnp0X2o0QWhQVndldDh5ZUtKeUpMMGYtRnlIbktsRXRxanBLeXNVaVRNeUNhaExNQ3hKbHE3UzFWSmxjaW5wdkViSVpscm1OQ1o0X1ZGMmt0S3FQd2F6ZXZfV3NJaVhKdlBHMjFDZXFWWnRUc0Y3eEdvNzd0Z1ZaTkFoblNHMk5UUG1hMlEzNllJbUh2cjRMNUJPSmFWc3hrWTZxNGkxdnQxZWkyUjNsUE5WNDJmMlFIQ1ExaEtXVjItSTVrMW9BZVBDdGhTYkRpT0VXaVE?oc=5",
-      "summary": "Joia do Corinthians revela impacto emocional após sequência de lesões e agradece apoio do clube Meu Timão",
-      "publishedAt": "2027-01-01T00:35:00Z",
       "source": "Meu Timão"
     },
     {
@@ -39,27 +88,6 @@
       "source": "R7"
     },
     {
-      "title": "Idealizador da SAFiel revela planos para 2027 e se coloca à disposição do Corinthians",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN1RfWm9aR09hVkwzbDYwSFcxS0N3bmpiRXYxSmRXSTN2MmRHLXFTVUo0Mi1Kck1jSi1wNDR4bTlTa2UtRzFsTVNzb1NQNXlsVG1KUHhUNmM2LXBzd2NsS2JiUGloaFg5Sndqc0RYaHRvUjRWQWJfNEEzU3pfeFd0SlZ5cERUTTFPY0VYLW9ZajJ1VkI1UzZGRWF4TE0xampZdjFaWmhONUItZHJIeld4bzV6LUEzekRlN3k2SFU3eGFCTGJVOFRMdGRvMGhiTGk5R1Jtb05La0hUS2pF?oc=5",
-      "summary": "Idealizador da SAFiel revela planos para 2027 e se coloca à disposição do Corinthians Meu Timão",
-      "publishedAt": "2026-12-31T22:33:00Z",
-      "source": "Meu Timão"
-    },
-    {
-      "title": "Gui Negão quer deixar o Corinthians, mas descarta acionar clube na Justiça",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWURLNUROUkt0VGZ3ZTR5SXhrRk44bmRVNEV3NUtncDM0Q0dkU240ZEg5NWJBNkVZdmZpc3hKNG0zQlNqM3V6eVcySGhDQkR2NElST3M1Vmg3dThfb01mamJDZ3gzWkppMWJWelJmNmNUemhZeGsxTUp6UFBtWTEwQlhOVzJCaDhyQmpGRFc1M0hTU1NfOVdyVFhHdW92bFdMNFh6bDlsWW50SHc0dXdGMlN0RUxPeXVZcTJueTNzQ01DY1FZaWxPeTZhRFVleW9WX0tUQ1JSQkluRE5ZWGR6UE05enlreW1XcEVwT21OZHJwdndPbFNiag?oc=5",
-      "summary": "Gui Negão quer deixar o Corinthians, mas descarta acionar clube na Justiça Terra",
-      "publishedAt": "2026-12-31T22:03:00Z",
-      "source": "Terra"
-    },
-    {
-      "title": "Meia-atacante revelado pelo Corinthians brilha em duelo de Filhos do Terrão nos Emirados Árabes",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSDd0RHJybzJzX1FYM2NyQm1iMXNRN2pyMzFheGRCUkFKMkp4RUtyYmlfWm9QTlZFV2p0Q0h4dVZFd3dQVDE1TVpZcTVfU0h4MVRzTnpLdFg0ZGFadGlSUVgtbGlSVTZWQWZSWm5SZ2lKU1lSTlo3dUJOWlg1VlpZVzdmcFh2UlpWX2pKaEw4SjVISHBOcWFrRHBIRHk5MmNocmRHM1NxMTZYX080YnJHZm50cHlWalNpQXBiU0dpNHQ3U3ZHdUhVUVZaQjZHdXVpS0M1UnpTWXZlSmpMSk5HU3ItSXV5aUpzTHc?oc=5",
-      "summary": "Meia-atacante revelado pelo Corinthians brilha em duelo de Filhos do Terrão nos Emirados Árabes Meu Timão",
-      "publishedAt": "2026-12-31T22:02:00Z",
-      "source": "Meu Timão"
-    },
-    {
       "title": "Resumo da Central: Corinthians vende André ao Napoli, Ganso se despede do Flu e Botafogo tem saídas",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPenJTTEUxRE5GODFtcXFYdGliWXJXNzZPQzh6RGtGVk9tQlYzYUFPVWZsS3d6My1mUlhDXzRTQUVzSmlzV2xTdEpKU0k1THNsaXdlcHdCWl9GMFl2eS1SX2xaWG1XcHFVR0wxSHBDQXNaTFNJMzMwNko2RmFKTXBLTlZxMURNc0wyTERBRXJKTVJlRUk1UzVFWlRMTU1EdDRNQXRIM1pGT2Fycmt2eVdJT1BmdTU2c2E1d2RyY3VrZTV4M0Z1NUFRSkI4bGZDZUllcmxCYlNRRlNJQ3NkNjNYdTRkdnI2bWtFRmfSAfgBQVVfeXFMTWthSWU5UWxUN0lUXy1VRmJPUkQzSjFjbDNCNkgxNXdLb3pUS1ByMVhJZ3BwRjBaVUdsTkpHWWRweC1FNFY2NXJQSDZ6Z01hTllFX0VrY0tIbUw1RUdDQlQ1THBYYzJaRzhlNFNlSjZrUXI1ZXdweV8wSkZXbmE1TzdIaE5DNWxNclI2U1FjLVA2Xzk4RWxTYTg0aklfUkNBRVAwWVNhTE52RDZxVFBEUmVSMnBtdXdJckhmMHhRWmNTZDdBWU9qYzJrR1h0V2I3cktMUi1EVk1oSXl6MUUxckdrUEtLTHROaGFVQWlBcEpxRlBGYjZtZGk?oc=5",
       "summary": "Resumo da Central: Corinthians vende André ao Napoli, Ganso se despede do Flu e Botafogo tem saídas ge",
@@ -79,34 +107,6 @@
       "summary": "Turbulências, transfer bans e alívio final: relembre como foi o 2026 do futebol do Corinthians Meu Timão",
       "publishedAt": "2026-12-31T20:30:00Z",
       "source": "Meu Timão"
-    },
-    {
-      "title": "Corinthians reclama de horários da Copinha por calor e pede jogos à noite",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkJxRmlqQUFfYTd4T2pxVVFudGZKTEpEZXVyZ3JERFJoUEs5X1FsSkgzWWF3MHZYSEdmZHdKTEVvSGdCUENrOFZQaGo3VmlmWEViYkE2S1BaZk9sMU9McG11QlI5WnlDQUQ5UjVNeGVudnFHTTdpZFF5U0FjYUhvUTJ5ZWJSUk1uaGp5dkJwVWc3QjR5VE0wUlBpWDlSUXFxWG1jSXR5ek5lckhxbW93NnM4MThvb0wtYWdhYVp2N2pPZHNkMjMtUTJ0UHhaMHN3SnFnSGVaRHpoMUNvRUE?oc=5",
-      "summary": "Corinthians reclama de horários da Copinha por calor e pede jogos à noite UOL",
-      "publishedAt": "2026-12-31T19:51:41Z",
-      "source": "UOL"
-    },
-    {
-      "title": "Atacante revela desejo de deixar o Corinthians e descarta acionar o clube na Justiça",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM1dQSFJYd0RCZkVwekZLdnh6bllMUTZSYUM2dlZYV0dHdllEdEtua3gzSzI2ci1taUhfNzlqMnZPUzZpeFBFOHZ3YmpqRkd6bWVZYjhZb3haWUZFbnRKT21Gc083NXd5dUFESTBCdmxjODdQWThuT0dOd21lVTBZbFlaZk1zaWJOY0dYQmRHem9pOXQtQW10aVk3Qm9YbUxPb0pKUENSM1kyUVYyUUFGTVRraXZwM051UThIcDY1Qkp1MEI5bHZ5cmxTeUNkNEF6VU0wSkd6NW9KLTQ?oc=5",
-      "summary": "Atacante revela desejo de deixar o Corinthians e descarta acionar o clube na Justiça Meu Timão",
-      "publishedAt": "2026-12-31T19:42:00Z",
-      "source": "Meu Timão"
-    },
-    {
-      "title": "Onda de calor faz FPF alterar jogos da Copinha; Corinthians tem jogo mantido por transmissão",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaThjZWdiOGhFNnhSazltNlNSWXZndnpSYW5JQTFfRmdkXy02VC1PR1JtZk5UUU42djBaSHJ2QW9ORzIzeHBVSlZZa1hiZ2g1X2owckdhd3ozRVRGSXJkN1lWaDlKcXpaTnI4eUNCbnlFWnZTR21IWVdTWDB4Z3NxQndXV1psS1NTV3lLRGlhcU5ya0picWtjUGNnLWtiS1haMlJlSm40bFhfckhKSndhdUY2NTNMVmg5ellCTHFVR21VbFlJTUxVVW9jUlE0MzJkdmZBREZmQUZvblh5SzF5S1dCTzE?oc=5",
-      "summary": "Onda de calor faz FPF alterar jogos da Copinha; Corinthians tem jogo mantido por transmissão Meu Timão",
-      "publishedAt": "2026-12-31T19:16:53Z",
-      "source": "Meu Timão"
-    },
-    {
-      "title": "Atacante aponta descumprimento do Corinthians e é direto sobre entrar na Justiça",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUkcwNnNjSGpWMG4xbi1BSG9uTzNMdGFKdHlSekxYUmVvT3gxWHhOTGJ4cUpWVi0yWTVDd2dLTmIxcGdRVTl1QzNUMmRMTjFUZlhNT0xGZF9NLXY4dzgxRDNycVNDYWNMYmc4aFAyQVpIblpadjExZjZBdzVuVlBhb0l6RzJ1RXFaWGwzRVZvQmZ0NWJRd28xSHZOYlIwOUZ5ci13S3JPT2ZoYjV2QVBVX1dhNjRjZGIzbmJwaHVwWTF2b1AyR18tRVpnZ1oteGdheHpnMHlENDB1MF9rN3djSF8wYjBxaWx6aGJYdlhSbXVqU3ptWE9YV2hUZ01zSUU5c0E?oc=5",
-      "summary": "Atacante aponta descumprimento do Corinthians e é direto sobre entrar na Justiça Rádio Itatiaia",
-      "publishedAt": "2026-12-31T19:14:26Z",
-      "source": "Rádio Itatiaia"
     }
   ]
 }
